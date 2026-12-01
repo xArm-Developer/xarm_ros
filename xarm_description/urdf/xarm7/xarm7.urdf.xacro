@@ -67,11 +67,11 @@
 
     <link name="${prefix}link_base">
       <inertial>
-        <origin xyz="-0.021131 -0.0016302 0.056488" rpy="0 0 0" />
-        <mass value="0.88556" />
+        <origin xyz="-0.0026 0.0 0.1036" rpy="0 0 0" />
+        <mass value="2.788" />
         <inertia
-          ixx="0.0030595" ixy="0.00012259" ixz="-0.00062705"
-          iyy="0.0037783" iyz="0.00027023" izz="0.0020125" />
+          ixx="0.00873844" ixy="-1.724E-05" ixz="-1.698E-04"
+          iyy="0.008" iyz="-4.797E-06" izz="0.03241174" />
       </inertial>
       <xacro:common_link_visual 
         mesh_filename="${visual_dir}/link_base"  

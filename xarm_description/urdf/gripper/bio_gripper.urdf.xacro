@@ -107,7 +107,7 @@
     <link name="${prefix}link_tcp" />
 
     <joint name="${prefix}joint_tcp" type="fixed">
-      <origin xyz="0.135 0 0.055" rpy="0 0 0" />
+      <origin xyz="0.1595 0 0.0595" rpy="0 0 0" />
       <parent link="${prefix}bio_gripper_base_link" />
       <child link="${prefix}link_tcp" />
     </joint>
